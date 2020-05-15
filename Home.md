@@ -24,7 +24,7 @@ The [SimplePatchTool wiki](https://github.com/yasirkula/SimplePatchTool/wiki) is
 
 Some of the example scenes use the [PatcherUI](https://github.com/yasirkula/UnitySimplePatchTool/blob/master/Plugins/SimplePatchTool/Demo/PatcherUI.cs) prefab to show *SimplePatchTool*'s progress to the user; feel free to use it in your own projects, as well:
 
-![patcher_ui](https://github.com/yasirkula/UnitySimplePatchTool/blob/master/Images/patcher-ui.png)
+![patcher_ui](https://github.com/yasirkula/UnitySimplePatchTool/blob/master/.github/Images/patcher-ui.png)
 
 ## Source Code
 
