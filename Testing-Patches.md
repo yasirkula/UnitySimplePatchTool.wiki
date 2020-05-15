@@ -4,4 +4,4 @@ After creating a patch, you can quickly test it via the **PatcherControlPanelDem
 - open the *PatcherControlPanelDemo* scene and enter Play mode
 - fill the required fields (use `file://C:\Users\USERNAME\Desktop\Project\Output\VersionInfo.info` as *VersionInfo URL*) and hit *PATCH!*
 
-![unity-testing-patches](https://raw.githubusercontent.com/yasirkula/UnitySimplePatchTool/master/Images/testing-patches.png)
+![unity-testing-patches](https://raw.githubusercontent.com/yasirkula/UnitySimplePatchTool/master/.github/Images/testing-patches.png)
