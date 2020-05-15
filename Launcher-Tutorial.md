@@ -1,4 +1,4 @@
-![launcher_ui](https://github.com/yasirkula/UnitySimplePatchTool/blob/master/Images/launcher-demo.png)
+![launcher_ui](https://github.com/yasirkula/UnitySimplePatchTool/blob/.github/master/Images/launcher-demo.png)
 
 The **LauncherDemo** example scene allows you to quickly create a launcher that can update itself with self patching, in addition to patching and launching a separate main app. Launcher first checks if it is up-to-date (if not, updates itself with a self patcher) and then checks if the main app is up-to-date (if not, updates it directly, i.e. without using a self patcher). If you don't provide a VersionInfo url for one of these patches, that patch will be skipped.
 
