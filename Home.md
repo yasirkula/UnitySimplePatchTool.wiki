@@ -1,0 +1,18 @@
+Welcome to SimplePatchTool's wiki! You are highly recommended to take a look at the [Glossary](https://github.com/yasirkula/SimplePatchTool/wiki/Glossary) before navigating around.
+
+## Usage
+
+1. [integrate SimplePatchTool to your project](Integrating-SimplePatchTool)
+2. build the Unity project
+3. [create your first patch and push it to the server of your choice](Creating-Patches)
+4. whenever you update the app, create another patch and push it to the server
+5. each time you push a new patch to the server, your clients will automatically fetch it and keep themselves up-to-date
+
+## Tutorials
+
+- [Creating a self patching app](Self-Patching-App-Tutorial)
+- [Creating a launcher](Launcher-Tutorial)
+
+## Source Code
+
+This plugin uses [SimplePatchTool](https://github.com/yasirkula/SimplePatchTool/)'s SimplePatchToolCore and SimplePatchToolSecurity modules without any modifications, so you can make any changes to these modules, rebuild them and replace the dll files at Plugins/SimplePatchTool/DLL with the updated ones.
