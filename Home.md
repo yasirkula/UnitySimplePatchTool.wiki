@@ -4,7 +4,7 @@ Welcome to SimplePatchTool's wiki! You are highly recommended to take a look at 
 
 1. [integrate SimplePatchTool to your project](Integrating-SimplePatchTool)
 2. build the Unity project
-3. [create your first patch and push it to the server of your choice](Creating-Patches)
+3. [create your first patch and push it to the server of your choice](https://github.com/yasirkula/SimplePatchTool/wiki/Creating-Patches)
 4. whenever you update the app, create another patch and push it to the server
 5. each time you push a new patch to the server, your clients will automatically fetch it and keep themselves up-to-date
 
