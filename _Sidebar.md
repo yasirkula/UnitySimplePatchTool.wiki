@@ -2,9 +2,7 @@
 
 - [Homepage](./)
 - [Integrating SimplePatchTool](Integrating-SimplePatchTool)
-  - [Using Scripting API](https://github.com/yasirkula/SimplePatchTool/wiki/Integrating-SimplePatchTool)
-  - [Using PatcherWrapper Component](Using-PatcherWrapper-Component)
-  - [Unity-specific Changes](Unity-specific-Changes)
+- [Creating Patches](https://github.com/yasirkula/SimplePatchTool/wiki/Creating-Patches)
 
 **Tutorials**
 - [Self Patching App](Self-Patching-App-Tutorial)
