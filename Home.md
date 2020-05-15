@@ -1,4 +1,4 @@
-Welcome to SimplePatchTool's wiki! You are highly recommended to take a look at the [Glossary](https://github.com/yasirkula/SimplePatchTool/wiki/Glossary) before navigating around.
+Welcome to UnitySimplePatchTool's wiki! You are highly recommended to take a look at the [Glossary](https://github.com/yasirkula/SimplePatchTool/wiki/Glossary) before navigating around.
 
 ## Usage
 
