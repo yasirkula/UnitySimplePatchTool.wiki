@@ -1,5 +1,7 @@
 Welcome to UnitySimplePatchTool's wiki! You are highly recommended to take a look at the [Glossary](https://github.com/yasirkula/SimplePatchTool/wiki/Glossary) before navigating around.
 
+The [SimplePatchTool wiki](https://github.com/yasirkula/SimplePatchTool/wiki) is referenced throughout this wiki.
+
 ## Usage
 
 1. [integrate SimplePatchTool to your project](Integrating-SimplePatchTool)
@@ -15,4 +17,4 @@ Welcome to UnitySimplePatchTool's wiki! You are highly recommended to take a loo
 
 ## Source Code
 
-This plugin uses [SimplePatchTool](https://github.com/yasirkula/SimplePatchTool/)'s SimplePatchToolCore and SimplePatchToolSecurity modules without any modifications, so you can make any changes to these modules, rebuild them and replace the dll files at Plugins/SimplePatchTool/DLL with the updated ones.
+This plugin uses [SimplePatchTool](https://github.com/yasirkula/SimplePatchTool/)'s *SimplePatchToolCore* and *SimplePatchToolSecurity* modules without any modifications, so you can make any changes to these modules, rebuild them and replace the dll files at *Plugins/SimplePatchTool/DLL* with the updated ones.
