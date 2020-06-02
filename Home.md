@@ -2,6 +2,11 @@ Welcome to UnitySimplePatchTool's wiki! You are highly recommended to take a loo
 
 The [SimplePatchTool wiki](https://github.com/yasirkula/SimplePatchTool/wiki) is referenced throughout this wiki.
 
+## Requirements
+
+- in **Edit-Project Settings-Player**, change **Api Compatibility Level** to **.NET 2.0** or higher (i.e. don't use *.NET 2.0 Subset* or *.NET Standard 2.0*)
+- *(optional)* in **Edit-Project Settings-Player**, enable **Run In Background** so that SimplePatchTool can continue running while the application is minimized/not focused
+
 ## Usage
 
 1. [integrate SimplePatchTool to your project](Integrating-SimplePatchTool)
